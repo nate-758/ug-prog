@@ -13,9 +13,5 @@ void ft_print_number_len(int number) {
    
 }
 
-int main(){
-    ft_print_number_len(-12);
-    
-}
 
 
