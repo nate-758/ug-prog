@@ -27,4 +27,4 @@ void ft_print_even_odd(int start, int end){
             printf("Odd : ");
             for (int i = start; i <= end; i += 2)
                 printf("%d", i);
-        printf("\n");}
+        printf("\n");}}
