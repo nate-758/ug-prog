@@ -1,6 +1,10 @@
-void ft_array_sort_asc(int tab[], int size){
+void ft_array_sort_asc(int tab[], int size)
+{
     int min_index;
     int temp;
+
+    if (!tab || size <= 1)
+        return;
 
     for (int i = 0; i < size - 1; i++)
     {
@@ -16,4 +20,5 @@ void ft_array_sort_asc(int tab[], int size){
         tab[i] = tab[min_index];
         tab[min_index] = temp;
     }
-}
+}  
+
