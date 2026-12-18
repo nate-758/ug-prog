@@ -1,10 +1,13 @@
-void ft_array_cpy(int src[], int dest[], int size){
-    int i = size -1;
-    int j = 0;
+void ft_array_cpy(int src[], int dest[], int size)
+{
+    int i = 0;
 
-    while(i >= 0){
-        dest[j] = src[i];
-        j++;
-        i--;
+    if (!src || !dest || size <= 0)
+        return;
+
+    while (i < size)
+    {
+        dest[i] = src[size - 1 - i];
+        i++;
     }
 }
